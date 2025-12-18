@@ -1,0 +1,2 @@
+# RandomClassWithWork
+Przykładowe klasy 
